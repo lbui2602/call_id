@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/iv_contact_image"
+        android:layout_width="@dimen/_45sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:gravity="center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_checked"
+        android:layout_width="@dimen/_14sdp"
+        android:layout_height="@dimen/_14sdp"
+        android:src="@drawable/ic_person_checked"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@id/iv_contact_image"
+        app:layout_constraintBottom_toBottomOf="@id/iv_contact_image" />
+
+    <TextView
+        android:id="@+id/tv_contact_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="John doe"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintBottom_toTopOf="@id/tv_contact_number"
+        app:layout_constraintStart_toEndOf="@+id/iv_contact_image"
+        app:layout_constraintTop_toTopOf="@id/iv_contact_image" />
+
+    <TextView
+        android:id="@+id/tv_display_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:background="@drawable/bg_round_stroke_true"
+        android:text="true"
+        android:gravity="center"
+        android:visibility="gone"
+        android:paddingHorizontal="@dimen/_5sdp"
+        android:textColor="@color/color_main"
+        app:layout_constraintBottom_toBottomOf="@id/tv_contact_name"
+        app:layout_constraintStart_toEndOf="@+id/tv_contact_name"
+        app:layout_constraintTop_toTopOf="@id/iv_contact_image" />
+
+    <TextView
+        android:id="@+id/tv_contact_number"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:text="095656656"
+        android:gravity="start|center_vertical"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:visibility="gone"
+        android:textColor="@color/color_667085"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn_favourite"
+        app:layout_constraintStart_toStartOf="@+id/tv_contact_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_contact_name" />
+
+    <ImageView
+        android:id="@+id/btn_favourite"
+        android:layout_width="@dimen/_35sdp"
+        android:layout_height="@dimen/_35sdp"
+        android:visibility="gone"
+        android:src="@drawable/ic_btn_favourite"
+        android:layout_marginEnd="@dimen/_10sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btn_call"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/btn_call"
+        android:layout_width="@dimen/_28sdp"
+        android:layout_height="@dimen/_28sdp"
+        android:src="@drawable/ic_call_circle_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/conversation_frame"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/tiny_margin"
+    android:clickable="true"
+    android:focusable="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/conversation_holder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/small_margin"
+        android:paddingTop="@dimen/activity_margin"
+        android:paddingEnd="@dimen/normal_margin"
+        android:paddingBottom="@dimen/activity_margin">
+
+        <ImageView
+            android:id="@+id/conversation_image"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignTop="@+id/layout_information"
+            android:layout_alignBottom="@+id/layout_information"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/normal_margin"
+            android:layout_marginEnd="@dimen/normal_margin"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@mipmap/ic_sms_messenger" />
+
+        <ImageView
+            android:id="@+id/dot_is_read"
+            android:layout_width="@dimen/_6sdp"
+            android:layout_height="@dimen/_6sdp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/normal_margin"
+            android:src="@drawable/ic_dot_unread_message"
+            app:layout_constraintBottom_toBottomOf="@id/tv_conversation_date"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_conversation_date" />
+
+        <TextView
+            android:id="@+id/tv_conversation_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginTop="@dimen/tiny_margin"
+            android:layout_marginEnd="@dimen/_4sdp"
+            android:layout_toStartOf="@id/dot_is_read"
+            android:text="Thursday"
+            android:textAlignment="viewStart"
+            android:textColor="#667085"
+            android:textDirection="locale"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/dot_is_read"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RelativeLayout
+            android:id="@+id/pin_indicator_l"
+            android:layout_width="@dimen/normal_icon_size"
+            android:layout_height="@dimen/normal_icon_size"
+            android:layout_alignTop="@+id/layout_information"
+            android:layout_alignBottom="@+id/layout_information"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/normal_margin"
+            android:layout_marginEnd="@dimen/normal_margin"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/layout_information"
+            app:layout_constraintEnd_toStartOf="@id/layout_information"
+            app:layout_constraintTop_toTopOf="@id/layout_information">
+
+            <ImageView
+                android:id="@+id/pin_indicator"
+                android:layout_width="@dimen/pin_icon_size"
+                android:layout_height="@dimen/pin_icon_size"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/ic_pin_filled_vector" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/layout_information"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:layout_toStartOf="@id/tv_conversation_date"
+            android:layout_toEndOf="@+id/conversation_image"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tv_conversation_date"
+            app:layout_constraintStart_toEndOf="@id/conversation_image"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <TextView
+                android:id="@+id/conversation_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="0dp"
+                android:paddingEnd="@dimen/activity_margin"
+                android:textAlignment="viewStart"
+                android:textDirection="locale"
+                android:textSize="@dimen/_14ssp"
+                tools:text="John" />
+
+            <TextView
+                android:id="@+id/draft_indicator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/conversation_address"
+                android:layout_alignParentStart="true"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="0dp"
+                android:paddingEnd="@dimen/small_margin"
+                android:text="@string/draft"
+                android:textAlignment="viewStart"
+                android:textColor="@color/color_primary"
+                android:textDirection="locale"
+                android:textSize="@dimen/_10ssp"
+                android:textStyle="italic" />
+
+            <TextView
+                android:id="@+id/conversation_body_short"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/conversation_address"
+                android:layout_toEndOf="@+id/draft_indicator"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="0dp"
+                android:paddingEnd="@dimen/activity_margin"
+                android:textAlignment="viewStart"
+                android:textDirection="locale"
+                android:textSize="@dimen/_10ssp"
+                tools:text="Hey buddy!" />
+
+            <TextView
+                android:id="@+id/conversation_date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/conversation_body_short"
+                android:layout_alignParentStart="true"
+                android:layout_marginTop="@dimen/tiny_margin"
+                android:alpha="0.4"
+                android:visibility="gone"
+                android:textAlignment="viewStart"
+                android:textDirection="locale"
+                android:textSize="@dimen/_10ssp"
+                tools:text="13:30" />
+
+        </RelativeLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

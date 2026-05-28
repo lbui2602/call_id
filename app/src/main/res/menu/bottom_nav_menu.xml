@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/callFragment"
+        android:icon="@drawable/item_nav_call"
+        android:title="@string/calls" />
+    <item
+        android:id="@+id/messageFragment"
+        android:icon="@drawable/item_nav_message"
+        android:title="@string/message" />
+    <item
+        android:id="@+id/blockFragment"
+        android:icon="@drawable/item_nav_block"
+        android:title="@string/block" />
+    <item
+        android:id="@+id/settingFragment"
+        android:icon="@drawable/item_nav_setting"
+        android:title="@string/setting" />
+</menu>

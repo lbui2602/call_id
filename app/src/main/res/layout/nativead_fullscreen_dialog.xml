@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@+id/layoutAdFullScreen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <include layout="@layout/ads_native_full_screen_shimmer" />
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/btn_close"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="8dp"
+        android:src="@drawable/ic_close_native_full_screen"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_count_down"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="8dp"
+        android:background="@drawable/bg_count_down_text"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="5"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+</RelativeLayout>
+
+

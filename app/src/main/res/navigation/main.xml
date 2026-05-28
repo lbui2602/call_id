@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    app:startDestination="@id/callFragment">
+
+    <fragment
+        android:id="@+id/callFragment"
+        android:name="com.callerid.call.blocker.security.ui.home.call.CallFragment"
+        android:label="fragment_call"
+        tools:layout="@layout/fragment_call" />
+    <fragment
+        android:id="@+id/blockFragment"
+        android:name="com.callerid.call.blocker.security.ui.home.block.BlockSpamFragment"
+        android:label="fragment_block"
+        tools:layout="@layout/fragment_spam_block" />
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.callerid.call.blocker.security.ui.home.contact.ContactFragment"
+        android:label="fragment_contact"
+        tools:layout="@layout/fragment_contact" />
+    <fragment
+        android:id="@+id/messageFragment"
+        android:name="com.callerid.call.blocker.security.ui.home.message.MessageFragment"
+        android:label="fragment_message"
+        tools:layout="@layout/fragment_message" />
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.callerid.call.blocker.security.ui.home.setings.SettingFragment"
+        android:label="fragment_setting"
+        tools:layout="@layout/fragment_setting" />
+</navigation>

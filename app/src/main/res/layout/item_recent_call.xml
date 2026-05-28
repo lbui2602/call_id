@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/item_recents_holder"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/selector"
+    android:paddingVertical="@dimen/_8sdp"
+    android:paddingHorizontal="@dimen/_10sdp">
+
+    <FrameLayout
+        android:id="@+id/frame_recent_avatar"
+        android:layout_width="@dimen/_45sdp"
+        android:layout_height="@dimen/_45sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progressBar"
+            android:layout_width="@dimen/_45sdp"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:indeterminateBehavior="cycle"
+            android:visibility="visible"
+            app:indicatorColor="@color/primaryColor"
+            app:indicatorSize="@dimen/_45sdp"
+            app:trackColor="@color/white"
+            app:trackThickness="2dp" />
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/iv_recent_image"
+            android:layout_width="@dimen/_43sdp"
+            android:layout_height="@dimen/_43sdp"
+            android:layout_gravity="center"
+            android:visibility="visible" />
+
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/iv_checked"
+        android:layout_width="@dimen/_14sdp"
+        android:layout_height="@dimen/_14sdp"
+        android:src="@drawable/ic_person_checked"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/frame_recent_avatar"
+        app:layout_constraintEnd_toEndOf="@id/frame_recent_avatar" />
+
+    <LinearLayout
+        android:id="@+id/ll_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        app:layout_constraintStart_toEndOf="@+id/frame_recent_avatar"
+        app:layout_constraintTop_toTopOf="@id/frame_recent_avatar"
+        app:layout_constraintEnd_toStartOf="@+id/btn_call"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="@+id/frame_recent_avatar">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_display_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:includeFontPadding="false"
+                android:maxLength="20"
+                android:text="0363764666đ"
+                android:textColor="#101828"
+                android:textSize="@dimen/_13ssp"
+                app:layout_constraintBottom_toTopOf="@id/tv_display_status"
+                app:layout_constraintEnd_toStartOf="@+id/iv_recent_call"
+                app:layout_constraintHorizontal_bias="0"
+                app:layout_constraintStart_toEndOf="@+id/frame_recent_avatar"
+                app:layout_constraintTop_toTopOf="@id/frame_recent_avatar" />
+
+            <TextView
+                android:id="@+id/tv_display_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:background="@drawable/bg_round_stroke_true"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:text="true"
+                android:textColor="@color/color_main"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_recent_call"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:contentDescription="@null"/>
+
+            <TextView
+                android:id="@+id/tv_duration_call"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_regular"
+                android:includeFontPadding="false"
+                android:gravity="center_vertical"
+                android:text="10:15 AM"
+                android:textColor="@color/color_667085"
+                android:textSize="@dimen/_10ssp"
+                android:visibility="visible"/>
+
+            <View
+                android:id="@+id/line_duration_call"
+                android:layout_width="1dp"
+                android:layout_height="@dimen/_10sdp"
+                android:layout_marginHorizontal="@dimen/_4sdp"
+                android:background="@color/color_667085"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/iv_recent_call"
+                app:layout_constraintStart_toEndOf="@id/tv_duration_call"
+                app:layout_constraintTop_toTopOf="@id/iv_recent_call" />
+
+            <TextView
+                android:id="@+id/tv_date_call"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_regular"
+                android:includeFontPadding="false"
+                android:gravity="center_vertical"
+                android:text="25 February 2025"
+                android:textColor="@color/color_667085"
+                android:textSize="@dimen/_10ssp"
+                android:visibility="visible"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btn_call"
+        android:layout_width="@dimen/_35sdp"
+        android:layout_height="@dimen/_35sdp"
+        android:src="@drawable/ic_call_circle_bg"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@id/frame_recent_avatar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/frame_recent_avatar" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/_8sdp"
+        app:layout_constraintStart_toStartOf="@id/frame_recent_avatar"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="#F9FAFF"
+        app:layout_constraintTop_toBottomOf="@id/frame_recent_avatar"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

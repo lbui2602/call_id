@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    //id test
+    <string name="facebook_app_id" translatable="false">953134163705508</string>
+    <string name="facebook_client_token" translatable="false">d44a77d1c9559980dd0ec7bb2f06e9d7</string>
+
+    <string name="banner_all" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+
+    <string name="inter_splash" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_apply_language" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_intro" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_home" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_tab" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_back" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_search" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_conversation" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_uninstall" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_splash_from_uninstall" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <string name="native_full_splash" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language_select" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_intro1" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_full_intro2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_intro3" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_full_intro3" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_intro4" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_full_all" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_uninstall" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_permission" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_exit" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_home" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_random_intro" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_endcall" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_all" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_full_apply_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+</resources>

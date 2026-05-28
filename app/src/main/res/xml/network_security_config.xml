@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <domain-config>
+        <domain includeSubdomains="true">
+            google-analytics.com
+        </domain>
+        <domain includeSubdomains="true">
+            google.com
+        </domain>
+        <domain includeSubdomains="true">
+            googleapis.com
+        </domain>
+        <domain includeSubdomains="true">
+            googlesyndication.com
+        </domain>
+        <domain includeSubdomains="true">
+            fonts.googleapis.com
+        </domain>
+        <domain includeSubdomains="true">
+            googletagmanager.comm
+        </domain>
+        <domain includeSubdomains="true">
+            googletagservices.com
+        </domain>
+        <domain includeSubdomains="true">
+            www.googletagservices.com
+        </domain>
+        <domain includeSubdomains="true">
+            gstatic.com
+        </domain>
+        <domain includeSubdomains="true">
+            googleusercontent.com
+        </domain>
+        <domain includeSubdomains="true">
+            youtube.com
+        </domain>
+        <domain includeSubdomains="true">
+            ytimg.com
+        </domain>
+        <domain includeSubdomains="true">
+            doubleclick.net
+        </domain>
+
+        <domain includeSubdomains="true">
+            googletagmanager.com
+        </domain>
+
+        <domain includeSubdomains="true">
+            IP addresses</domain>>
+        <domain includeSubdomains="true">
+            tpc.googlesyndication.com
+        </domain>
+
+        <domain includeSubdomains="true">
+            apis.google.com
+        </domain>
+        <domain includeSubdomains="true">
+            accounts.google.com
+        </domain>
+        <domain includeSubdomains="true">
+            play.google.com
+        </domain>
+        <domain includeSubdomains="true">
+            support.google.com
+        </domain>
+        <domain includeSubdomains="true">
+            www.google.com
+        </domain>
+        <domain includeSubdomains="true">
+            securepubads.g.doubleclick.net
+        </domain>
+        <domain includeSubdomains="true">
+            googleads.g.doubleclick.net
+        </domain>
+        <domain includeSubdomains="true">
+            www.google-analytics.com
+        </domain>
+        <domain includeSubdomains="true">
+            content-autofill.googleapis.com
+        </domain>
+        <domain includeSubdomains="true">
+            storage.googleapis.com
+        </domain>
+        <domain includeSubdomains="true">
+            pagead2.googlesyndication.com
+        </domain>
+        <domain includeSubdomains="true">
+            www.googletagmanager.com
+        </domain>
+        <domain includeSubdomains="true">
+            lh3.googleusercontent.com
+        </domain>
+        <domain includeSubdomains="true">
+            csi.gstatic.com
+        </domain>
+        <domain includeSubdomains="true">
+            fonts.gstatic.com
+        </domain>
+        <domain includeSubdomains="true">
+            www.gstatic.com
+        </domain>
+        <domain includeSubdomains="true">
+            adjust.com
+        </domain>
+        <domain includeSubdomains="true">
+            crashlytics.com
+        </domain>
+        <domain includeSubdomains="true">
+            facebook.com
+        </domain>
+        <domain includeSubdomains="true">
+            accounts.youtube.com
+        </domain>
+        <domain includeSubdomains="true">
+            truecallapp.com
+        </domain>
+
+        <base-config cleartextTrafficPermitted="false" />
+    </domain-config>
+</network-security-config>

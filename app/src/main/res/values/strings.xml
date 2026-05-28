@@ -1,0 +1,374 @@
+<resources>
+    <string name="app_name" translatable="false">True ID Call – Block Scam Call</string>
+
+    //language
+    <string name="english" translatable="false">English</string>
+    <string name="hindi" translatable="false">हिंदी </string>
+    <string name="spanish" translatable="false">Español</string>
+    <string name="french" translatable="false">Français</string>
+    <string name="portuguese" translatable="false">Português</string>
+    <string name="indonesia" translatable="false">Bahasa Indonesia</string>
+    <string name="chinese_simplified" translatable="false">中文（简体）</string>
+    <string name="chinese_tranditional" translatable="false">中文（繁體)</string>
+    <string name="brazil" translatable="false">Português (Brazil)</string>
+    <string name="arabic" translatable="false">عربي</string>
+    <string name="bengali" translatable="false">বাংলা</string>
+    <string name="russian" translatable="false">Русский</string>
+    <string name="Urdu" translatable="false">Urdu</string>
+    <string name="german" translatable="false">Deutsch</string>
+    <string name="japanese" translatable="false">日本語</string>
+    <string name="turkish" translatable="false">Türkçe</string>
+    <string name="korean" translatable="false">한국인</string>
+
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="audio_route_speaker">Speaker</string>
+    <string name="audio_route_earpiece">Earpiece</string>
+    <string name="audio_route_bluetooth">Bluetooth</string>
+    <string name="audio_route_wired_headset">Wired Headset</string>
+    <string name="audio_route_wired_or_earpiece">Wired or Earpiece</string>
+    <string name="asterisk">Asterisk</string>
+    <string name="call_number">Call number</string>
+    <string name="calling_blocked_number">The number you are calling is blocked</string>
+    <string name="default_phone_app_prompt">Please make this app the default Phone app</string>
+    <string name="carrier_send_error">Couldn\'t send message, carrier error</string>
+    <string name="invalid_short_code">Can\'t reply to short codes like this</string>
+    <string name="invalid_short_code_desc">You can only reply to short codes with numbers like \"503501\" but not to codes containing letters and numbers like \"AB-CD0\".</string>
+    <string name="attachment_sized_exceeds_max_limit">Attachment size exceeds max MMS limit</string>
+    <string name="sim_card_not_available">SIM card not available</string>
+    <string name="couldnt_download_mms">Couldn\'t download MMS</string>
+    <string name="empty_destination_address">Can\'t send message to an empty number</string>
+    <string name="unable_to_save_message">Unable to save message to the telephony database</string>
+    <string name="error_service_is_unavailable">Couldn\'t send message, service unavailable</string>
+    <string name="error_radio_turned_off">Couldn\'t send message, radio turned off</string>
+    <string name="archive">Archive</string>
+    <string name="rename_conversation">Rename conversation</string>
+    <string name="mark_as_read">Mark as Read</string>
+    <string name="mark_as_unread">Mark as Unread</string>
+    <string name="pin_conversation">Pin to the top</string>
+    <string name="unpin_conversation">Unpin</string>
+    <string name="archive_confirmation">Are you sure you want to archive %s?</string>
+    <string name="draft">Draft</string>
+    <string name="add_person">Add Person</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="conversation_details">Conversation details</string>
+    <string name="restore_all_messages">Restore all messages</string>
+    <string name="add_contact_or_number">Add Contact or Number…</string>
+    <string name="cancel_schedule_send">Cancel schedule send</string>
+    <string name="attachment">Attachment</string>
+    <string name="type_a_message">Type a message…</string>
+    <string name="sms">SMS</string>
+    <string name="mms">MMS</string>
+    <string name="schedule_message">Schedule message</string>
+    <string name="message_not_sent_touch_retry">Not sent. Touch to retry.</string>
+    <string name="sending">Sending…</string>
+    <string name="compress_error">Unable to compress image to selected size</string>
+    <string name="duplicate_item_warning">Duplicate item was not included</string>
+    <string name="must_pick_time_in_the_future">You must pick a time in the future</string>
+    <string name="string_language">Language</string>
+    <string name="string_please_select_language">Please select language</string>
+    <string name="please_select_language_to_continue">Please select language to continue</string>
+    <string name="permission">Permission</string>
+    <string name="recent">Recent</string>
+    <string name="contact">Contacts</string>
+    <string name="favorite">Favorite</string>
+    <string name="calls">Calls</string>
+    <string name="message">Message</string>
+    <string name="block">Block</string>
+    <string name="setting">Setting</string>
+    <string name="outgoing_calls">Outgoing Call</string>
+    <string name="missed_calls">Missed Call</string>
+    <string name="incoming_calls">Incoming Call</string>
+    <string name="spam_calls">Spam Call</string>
+    <string name="blocked_calls">Blocked Calls</string>
+    <string name="clear_all_calls">Clear all Calls</string>
+    <string name="spam">Spam</string>
+    <string name="blocked">Blocked</string>
+    <string name="create_new_contact">Create new contact</string>
+    <string name="add_to_spam">Add to spam</string>
+    <string name="add_block">Add block</string>
+    <string name="delete_conversation">Delete conversation</string>
+    <string name="write_a_message">Write a message</string>
+    <string name="conference">Conference</string>
+    <string name="call_on_hold">On Hold</string>
+    <string name="turn_microphone_off">Turn microphone off</string>
+    <string name="turn_speaker_on">Turn speaker on</string>
+    <string name="show_dialpad">Show dialpad</string>
+    <string name="hide_dialpad">Hide dialpad</string>
+    <string name="hold_call">Hold call</string>
+    <string name="call_add">Add call</string>
+    <string name="conference_manage">Manage conference call</string>
+    <string name="call_swap">Swap calls</string>
+    <string name="call_merge">Merge calls</string>
+    <string name="end_call">End call</string>
+    <string name="decline">Decline</string>
+    <string name="decline_call">Decline call</string>
+    <string name="accept">Accept</string>
+    <string name="accept_call">Accept call</string>
+    <string name="call_ended">Call Ended</string>
+
+    <string name="call_split">Split call</string>
+
+    <string name="unknown_caller">Unknown Caller</string>
+    <string name="choose_audio_route">Choose audio route</string>
+    <string name="turn_speaker_off">Turn speaker off</string>
+    <string name="turn_microphone_on">Turn microphone on</string>
+    <string name="resume_call">Resume call</string>
+    <string name="is_calling">Is Calling…</string>
+    <string name="dialing">Dialing…</string>
+    <string name="call_ending">Call Ending</string>
+    <string name="ongoing_call">Ongoing Call</string>
+    <string name="phone_number_details">Phone number details</string>
+    <string name="web_search">Web search</string>
+    <string name="contact_info">Contact info</string>
+    <string name="whatsapp">Whatsapp</string>
+    <string name="call_history">Call History</string>
+    <string name="see_all">See all</string>
+    <string name="copy_number">Copy number</string>
+    <string name="add_to_contact">Add to contact</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="history">History</string>
+    <string name="no_previous_calls">No previous calls have been found</string>
+    <string name="could_not_access_the_call_history">Could not access the call history</string>
+    <string name="request_access">Request access</string>
+    <string name="this_action_can_contain_ads">This action can contain ads</string>
+    <string name="callerid_requires_permission_to_use_the_device_s">CallerID requires permission to use the device’s.</string>
+    <string name="you_need_to_enable_permission_to_use_this_features">You need to enable permission to use this features</string>
+    <string name="enter_your_phone_number_and_sign_in_with_google">Enter your Phone Number and Sign In with Google</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="do_you_want_block">Do you want block ?</string>
+    <string name="do_you_want_set_spam">Do you want set spam ?</string>
+    <string name="do_you_want_delete">Do you want delete?</string>
+    <string name="are_you_sure_want_to_delete">Are you sure want to delete?</string>
+    <string name="txt_delete">Delete</string>
+    <string name="agree_continue"><![CDATA[Agree & Continue]]></string>
+    <string name="your_privacy_is_important_to_us">Your Privacy is Important to Us</string>
+    <string name="txt_privacy_1">We collect limited information about your calls, such as phone numbers and incoming/outgoing call history, to display caller information, identify numbers through call memory, and help you manage your calls.</string>
+    <string name="txt_privacy_2">Information about your contacts, including phone numbers and associated names, is accessed but rarely stored on your device to enhance the Caller ID experience. We improve your calling experience by providing frequently used contacts and favorites, and allow you to manage your call log. Rest assured, we do not store any of your contacts on our servers.</string>
+    <string name="txt_privacy_3">We access limited information about your messages, such as message IDs, timestamps, and messaging platform types, to identify spam, categorize messages, and provide smart messaging features. Please note that we do not store any of your messages on our servers.</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+    <string name="txt_continue">Continue</string>
+    <string name="enter_number">Enter Number</string>
+    <string name="allow">Allow</string>
+    <string name="txt_allow_title">Your contact list is secure and will not be shared with anyone.</string>
+    <string name="me">Me</string>
+    <string name="channel_received_sms">Received SMS</string>
+    <string name="reply">Reply</string>
+    <string name="new_message">New message</string>
+    <string name="message_not_sent_short">Message not sent</string>
+    <string name="message_sending_error">Your message to \'%s\' has not been sent</string>
+    <string name="start_conversation">Start a conversation</string>
+    <string name="no_conversations_found">No stored conversations have been found</string>
+    <string name="set_default_sms_app">Set default SMS app</string>
+    <string name="default_sms_perm_des">Set Phone Call Block - Block Spam as Default SMS App to Block, Mute and Identify Spam messages. Follow the following steps:</string>
+    <string name="step_1_choose_caller_id_app">Step 1: Choose Phone Call Block - Block Spam App</string>
+    <string name="step_2">Step 2:</string>
+    <string name="then_tab_the_text_set_as_default">Then tab the text “SET AS DEFAULT”</string>
+    <string name="set_caller_id_as_default_sms_app">Set Phone Call Block - Block Spam as Default SMS App to Block, Mute and Identify Spam messages.</string>
+    <string name="use_caller_id_as_default_sms_app">Use Phone Call Block - Block Spam as Default SMS App</string>
+    <string name="unread">Unread</string>
+    <string name="otp">OTP</string>
+    <string name="set_default_dialer">Set Default Dialer</string>
+    <string name="block_contact_success">Block contact success</string>
+    <string name="block_contact_failed">Block contact failed</string>
+    <string name="delete_contact_success">Delete contact success</string>
+    <string name="delete_contact_failed">Delete contact failed</string>
+    <string name="delete_success">Delete success</string>
+    <string name="delete_failed">Delete failed</string>
+    <string name="add_failed">Add failed</string>
+    <string name="add_success">Add success</string>
+    <string name="failed">Failed</string>
+    <string name="success">Success</string>
+    <string name="contact_already_blocked">Contact already blocked</string>
+    <string name="my_profile">My profile</string>
+    <string name="common_spammer">Common spammer</string>
+    <string name="private_hidden_numbers"><![CDATA[Private & hidden numbers]]></string>
+    <string name="international_numbers">International numbers</string>
+    <string name="not_in_contacts">Not in contacts</string>
+    <string name="call_notification">Call notification</string>
+    <string name="message_notification">Message notification</string>
+    <string name="call_ringtone">Call Ringtone</string>
+    <string name="message_ringtone">Message Ringtone</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="block_calls">Block calls</string>
+    <string name="auto_reject">Auto reject</string>
+    <string name="create_your_profile">Create your profile</string>
+    <string name="enter_your_first_name">Enter your first name</string>
+    <string name="first_name">First Name</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="enter_your_last_name">Enter your last name</string>
+    <string name="last_name">Last Name</string>
+    <string name="profile_updated_successfully">Profile updated successfully!</string>
+    <string name="failed_to_update_profile">Failed to update profile</string>
+    <string name="profile_not_found">Profile not found</string>
+    <string name="string_please_give_us_some_feedback">Please give us some feedback</string>
+    <string name="string_we_love_you_too">We love you too!</string>
+    <string name="string_thanks_for_your_feedback">Thanks for your feedback</string>
+    <string name="string_do_you_like_the_app">Do you like the app?</string>
+    <string name="string_let_us_know_your_experience">Let us know your experience</string>
+    <string name="Please_feedback">Please feedback</string>
+    <string name="string_exit">Exit</string>
+    <string name="string_rate">Rate</string>
+    <string name="string_thank_for_rate">Thank you for rating the app</string>
+    <string name="string_oh_no">Oh, no!</string>
+    <string name="string_good">Good!</string>
+    <string name="string_poor">Poor!</string>
+    <string name="string_great">Great!</string>
+    <string name="block_call_type">Block call type</string>
+    <string name="choose_block_call_type">Choose block call type</string>
+    <string name="silent">Silent</string>
+    <string name="done">Done</string>
+    <string name="contact_already_in_spam_list">Contact already in spam list</string>
+    <string name="contact_already_in_block_list">Contact already in block list</string>
+    <string name="permissions_not_granted">Permissions not granted!</string>
+    <string name="permissions_granted">Permissions granted!</string>
+
+    <plurals name="and_other_contacts">
+        <item quantity="one">and %d other</item>
+        <item quantity="other">and %d others</item>
+    </plurals>
+    <plurals name="delete_conversations">
+        <item quantity="one">%d conversation</item>
+        <item quantity="other">%d conversations</item>
+    </plurals>
+    <string name="unknown_error_occurred_sending_message">Could\'t send message, error code: %d</string>
+    <string name="set_default_caller_id_app">Do you want to set Phone Call Block - Block Spam as the default caller ID and spam call blocking app?</string>
+    <string name="sign_out">Sign out</string>
+    <string name="ask_sign_out">Do you want to delete account?</string>
+    <string name="new_call">New call</string>
+    <string name="speaker">Speaker</string>
+    <string name="mute">Mute</string>
+    <string name="keypad">Keypad</string>
+    <string name="end">End</string>
+    <string name="set_default_caller_id">Set Default Caller ID</string>
+    <string name="set_spam_blocker_phone_block_as_default_dialer_app_to_block_mute_and_identify_spam_call_follow_the_following_steps">Set Phone Call Block - Block Spam as Default Dialer App to Block, Mute and Identify Spam call. Follow the following steps:</string>
+    <string name="text_default_set_caller_id">Set Phone Call Block - Block Spam as Default Caller id App to Block, Mute and Identify Spam call. Follow the following steps:</string>
+    <string name="empty">Empty</string>
+    <string name="string_share">Share</string>
+    <string name="string_privacy_policy">Privacy policy</string>
+    <string name="string_email">Email</string>
+    <string name="string_search">Search</string>
+    <string name="text_intro_title_random_2">Stay alert to avoid being misled by phone scams and unwanted sales calls</string>
+    <string name="text_intro_title_random_1">Protect yourself from scam calls and unsolicited spam calls</string>
+    <string name="text_intro_title_random_3">Keep yourself safe from scam callers and unwanted phone disturbances</string>
+    <string name="text_intro_title_random_4">Be on guard against fake phone calls and intrusive callers</string>
+
+    <string name="show_call_details">Show call details</string>
+    <string name="remove_confirmation">Are you sure you want to remove the selected items from the Call History?</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="text_discard">Discard</string>
+    <string name="discard_change">Discard change</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="string_problem_1">Cannot use CallerID function</string>
+    <string name="string_problem_2">Unable to perform CallerID</string>
+    <string name="string_uninstall_option_1">Difficult to use</string>
+    <string name="string_uninstall_option_2">Too many ads</string>
+    <string name="string_uninstall_option_3">Function not working</string>
+    <string name="what_problems_you_encounter_during_use">What problems you encounter during use</string>
+    <string name="restart">Restart</string>
+    <string name="explore">Explore</string>
+    <string name="still_uninstall">Still uninstall</string>
+    <string name="still_dont_uninstall">Don\'t uninstall yet</string>
+    <string name="why_uninstall">Why uninstall %s?</string>
+    <string name="others">Others</string>
+    <string name="please_enter_the_reason_why_uninstall_application">Please enter the reason why uninstall application</string>
+    <string name="overlay_permission_title">You need provide overlay permission to use this feature</string>
+
+    <string name="delete_whole_conversation_confirmation">Are you sure you want to delete all messages of this conversation?</string>
+    <string name="spam_confirmation">Are you sure you want to add \"%s\" to spam list?</string>
+    <string name="new_unknown_numbers_found_notification">New Unknown Numbers Found!</string>
+    <string name="you_have_unread_messages_notification">You Have Unread Messages!</string>
+    <string name="click_to_see_more">Click to see more</string>
+    <string name="do_you_want_exit">Do you want exit ?</string>
+    <string name="callerid">CallerID</string>
+    <string name="no_internet_connection">No internet connection</string>
+    <string name="new_conversation">New conversation</string>
+    <string name="suggestions">Suggestions</string>
+    <string name="update_in_next_version">Update in next version</string>
+    <string name="default_phone_app">Default Phone App</string>
+    <string name="txt_default_phone_app_content">To help you identify callers and manage your calls</string>
+    <string name="caller_id_spam_app"><![CDATA[Caller ID & Spam App]]></string>
+    <string name="to_block_scams_and_spam_calls">To block scams and spam calls</string>
+    <string name="please_add_to_contact">Please add to contact</string>
+    <string name="app_not_found">App not found</string>
+    <string name="sign_in">Sign in</string>
+    <string name="how_to_grant_permission">How to grant permission</string>
+    <string name="other">Other</string>
+    <string name="edit_contact">Edit contact</string>
+    <string name="new_contact">New contact</string>
+    <string name="mail">Mail</string>
+    <string name="delete_contact">Delete contact</string>
+    <string name="recently">Recently</string>
+    <string name="messenger" translatable="false">Messenger</string>
+    <string name="date">Date</string>
+    <string name="location">Location</string>
+    <string name="note">Note</string>
+    <string name="enable">Enable</string>
+    <string name="txt_permiss_data">The application will access the call log to display the recent call list. The data is only stored on the device, not sent to the server.</string>
+    <string name="txt_call_log_permissions">Call Log Permissions</string>
+    <plurals name="delete_messages">
+        <item quantity="one">%d message</item>
+        <item quantity="other">%d messages</item>
+    </plurals>
+
+    <string name="string_require_permission">To continue, ID Tracker – Spam Call &amp; Block needs permission to use certain features on your device</string>
+    <string name="title_intro_1">Block Spam Calls Instantly</string>
+    <string name="title_intro_2">Smart Caller ID</string>
+    <string name="title_intro_3">Number Lookup</string>
+    <string name="title_intro_4">Smart And Intuitive</string>
+    <string name="content_intro_1">Keep unwanted calls away and enjoy a quieter, interruption-free phone experience.</string>
+    <string name="content_intro_2">Instantly identify incoming calls and avoid potential scams.</string>
+    <string name="content_intro_3">Quickly search a number and see who’s behind the call.</string>
+    <string name="content_intro_4">Effortlessly check unknown numbers anytime, anywhere.</string>
+    <string name="string_search_call">Search...</string>
+
+    <string name="string_applying_language">Applying language...</string>
+    <string name="string_save">Save</string>
+    <string name="string_term_of_use">Term of Use</string>
+    <string name="string_restore_purchase">Restore Purchase</string>
+    <string name="string_cancel_anytime">Cancel anytime</string>
+    <string name="string_start_free_trial">Start Free Trial</string>
+    <string name="string_days_free">3-day free trial then %s a week</string>
+    <string name="string_cost_week">%s/week</string>
+    <string name="string_due_today">%s0.00 due day</string>
+    <string name="string_function_2">Look up caller information</string>
+    <string name="string_function_1">Ad-free experience</string>
+    <string name="string_function_3">Identify phone numbers</string>
+    <string name="string_congratulations">Congratulations!</string>
+    <string name="string_go">Go</string>
+    <string name="string_successfully_upgraded_to_premium">You have been successfully upgraded to premium!</string>
+    <string name="string_unlock_features">Unlock Features</string>
+    <string name="string_please_upgrade_to_premium">Please upgrade to Premium or watch an ad to continue.</string>
+    <string name="string_watch_ads">Watch ads</string>
+    <string name="string_upgrade">Upgrade</string>
+    <string name="string_manage_subscription">Manage Subscription</string>
+    <string name="string_back_to_home">Back to Home</string>
+    <string name="string_you_are_using_the_week_package">You are currently on the weekly package at %s/week.</string>
+    <string name="string_get_premium"><![CDATA[<font color="#652AED">Get</font> <font color="#252525"> Premium</font>]]></string>
+    <string name="string_welcome_to_premium"><![CDATA[<font color="#652AED">Welcome to</font> <font color="#252525"> Premium</font>]]></string>
+    <string name="string_premium_active">Premium Active</string>
+    <string name="string_ads_free_all_features_unlocked">Ads free • All features unlocked</string>
+    <string name="string_manage">Manage</string>
+    <string name="string_upgrade_premium">Upgrade Premium</string>
+    <string name="string_no_ads_amp_premium_features"><![CDATA[No ads & Premium features]]></string>
+
+    <string name="string_languages">Languages</string>
+    <string name="txt_call_ended">Call ended</string>
+    <string name="txt_description_per">Caller ID requires permission!</string>
+    <string name="txt_loading_value">Loading (%1$d%%)...</string>
+    <string name="verified">Verified</string>
+
+    <string name="txt_unknown">Unknown</string>
+    <string name="txt_please_select_an_option">Please select an option</string>
+    <string name="txt_confirm_clear_all_recent">Are you sure you want to clear all recent calls?</string>
+    <string name="txt_please_wait_for_updating_system">Please wait for updating system</string>
+
+    <string name="messaging_blocked_number">The number you are messaging is blocked</string>
+    <string name="txt_title_ads_lock_screen">Important message from Caller ID</string>
+    <string name="txt_content_ads_lock_screen">About 90% of phone users face scam, harassing calls daily. Do you know how to protect against this?</string>
+
+    <string name="txt_answered_externally">Answered externally</string>
+    <string name="reject_call">Rejected Call</string>
+
+</resources>

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <group>
+        <path
+            android:strokeColor="#FF0077FF"
+            android:strokeWidth="1.5"
+            android:pathData="M18.33 10c0 4.6-3.73 8.33-8.33 8.33M18.33 10c0-4.6-3.73-8.33-8.33-8.33M18.33 10c0-1.38-3.73-2.5-8.33-2.5S1.67 8.62 1.67 10m16.66 0c0 1.38-3.73 2.5-8.33 2.5S1.67 11.38 1.67 10M10 18.33c-4.6 0-8.33-3.73-8.33-8.33M10 18.33c1.84 0 3.33-3.73 3.33-8.33S11.84 1.67 10 1.67m0 16.66c-1.84 0-3.33-3.73-3.33-8.33S8.16 1.67 10 1.67M1.67 10c0-4.6 3.73-8.33 8.33-8.33"/>
+    </group>
+</vector>
